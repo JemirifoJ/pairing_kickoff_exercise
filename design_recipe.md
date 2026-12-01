@@ -32,7 +32,7 @@ def your_function():
     pass
 ```
 
-## 3 exampples
+## 3 examples
 ```python
 # scenario 1
 
